@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this paper, please cite it as below."
+type: generic
+title: "Defending Against Agentic Offensive Frameworks"
+authors:
+  - family-names: "Siddiqui"
+    given-names: "Dato Arif"
+version: "1.0"
+date-released: 2026-12-26
+publisher:
+  name: "AIExecHub"
+license: CC-BY-4.0
+url: "https://www.aiexechub.com/research/defending-against-agentic-offensive-frameworks"
+keywords:
+  - agentic offensive frameworks
+  - agentic AI
+  - behavioral detection
+  - identity security
+  - incident response
+  - zero trust
+  - AI governance
+abstract: "Agentic offensive frameworks pair a large language model with conventional security tools, memory, and a feedback loop to plan, act, observe, and adapt. This paper reviews the evidence on frameworks such as ARTEX, CyberStrikeAI, Cairn, PentAGI, and HexStrike and sets out a defense-in-depth control model with a catalog of 105 defensive actions across the first 24 hours, 7 days, 30 days, and 90 days."
