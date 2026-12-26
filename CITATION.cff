@@ -10,6 +10,7 @@ date-released: 2026-12-26
 publisher:
   name: "AIExecHub"
 license: CC-BY-4.0
+doi: "10.5281/zenodo.25662640"
 url: "https://www.aiexechub.com/research/defending-against-agentic-offensive-frameworks"
 keywords:
   - agentic offensive frameworks

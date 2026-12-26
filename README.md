@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25662640.svg)](https://doi.org/10.5281/zenodo.25662640)
+
 # Defending Against Agentic Offensive Frameworks
 
 **Attack mechanics, supporting tools, evidence, and a defense-in-depth implementation program**
@@ -14,7 +16,7 @@ This paper reviews public reporting on ARTEX, CyberStrikeAI, Cairn, PentAGI, and
 
 ## Cite this paper
 
-Siddiqui, Dato Arif (2026). *Defending Against Agentic Offensive Frameworks* (Version 1.0). AIExecHub. DOI to be added on Zenodo publication.
+Siddiqui, Dato Arif (2026). *Defending Against Agentic Offensive Frameworks* (Version 1.0). AIExecHub. https://doi.org/10.5281/zenodo.25662640
 
 ## License
 
